@@ -1,0 +1,1662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>变压器回收_发电机回收_电缆线回收_电力设备高价上门回收</title>
+  <meta name="description" content="专业回收变压器、发电机、电缆线、配电柜、开关柜等电力设备，支持工厂、工地、配电房上门看货，免费估价，拆除清运，快速结算。" />
+  <meta name="keywords" content="变压器回收、发电机回收、电缆线回收、电力设备回收、配电柜回收、旧变压器回收、废旧电缆回收、工厂设备回收、配电房拆除回收、高价回收电力设备、工程剩余电缆回收、二手发电机回收、报废变压器回收" />
+  <meta name="theme-color" content="#0b1f35" />
+
+  <style>
+    :root {
+      --navy: #0b1f35;
+      --navy-2: #102d4a;
+      --steel: #5f6b7a;
+      --gray: #eef2f6;
+      --line: #d9e1ea;
+      --orange: #ff9f1c;
+      --yellow: #ffd166;
+      --white: #ffffff;
+      --black: #111827;
+      --green: #19a974;
+      --shadow: 0 20px 50px rgba(11, 31, 53, 0.14);
+      --radius: 18px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      color: var(--black);
+      background: #f7f9fc;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: #071829;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 14px;
+    }
+
+    .topbar-inner {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .topbar strong {
+      color: var(--yellow);
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(217, 225, 234, 0.85);
+    }
+
+    .header-inner {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: -0.5px;
+    }
+
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--orange), var(--yellow));
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+      font-size: 24px;
+      box-shadow: 0 12px 24px rgba(255, 159, 28, 0.28);
+    }
+
+    .logo small {
+      display: block;
+      color: var(--steel);
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: -4px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 15px;
+      color: #334155;
+      font-weight: 700;
+    }
+
+    .nav a:hover {
+      color: var(--orange);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 20px;
+      font-weight: 900;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+      white-space: nowrap;
+      font-size: 15px;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--orange), var(--yellow));
+      color: #172033;
+      box-shadow: 0 12px 28px rgba(255, 159, 28, 0.28);
+    }
+
+    .btn-dark {
+      background: var(--navy);
+      color: var(--white);
+      box-shadow: 0 12px 26px rgba(11, 31, 53, 0.24);
+    }
+
+    .btn-light {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--navy);
+      border: 1px solid var(--line);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255, 159, 28, 0.24), transparent 28%),
+        radial-gradient(circle at 80% 5%, rgba(46, 134, 193, 0.35), transparent 30%),
+        linear-gradient(135deg, #081827 0%, #0b1f35 48%, #132f4b 100%);
+      color: var(--white);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, black, transparent 90%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      min-height: calc(100svh - 112px);
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      align-items: center;
+      gap: 44px;
+      padding: 58px 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #d9ecff;
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(34px, 5vw, 60px);
+      line-height: 1.08;
+      letter-spacing: -2px;
+    }
+
+    .hero h1 span {
+      color: var(--yellow);
+    }
+
+    .hero-subtitle {
+      margin: 22px 0 0;
+      max-width: 720px;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: clamp(16px, 1.6vw, 20px);
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .trust-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .pill {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .hero-panel {
+      display: grid;
+      gap: 18px;
+    }
+
+    .quote-card {
+      background: rgba(255, 255, 255, 0.96);
+      color: var(--black);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .quote-card h2 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: var(--navy);
+      letter-spacing: -0.5px;
+    }
+
+    .quote-card p {
+      margin: 0 0 16px;
+      color: var(--steel);
+      font-size: 14px;
+    }
+
+    .quote-form {
+      display: grid;
+      gap: 10px;
+    }
+
+    .field {
+      width: 100%;
+      min-height: 46px;
+      padding: 12px 14px;
+      border-radius: 13px;
+      border: 1px solid var(--line);
+      font: inherit;
+      outline: none;
+      background: #fff;
+    }
+
+    .field:focus {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 4px rgba(255, 159, 28, 0.14);
+    }
+
+    textarea.field {
+      min-height: 76px;
+      resize: vertical;
+    }
+
+    .form-status {
+      display: none;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(25, 169, 116, 0.11);
+      color: #067647;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .form-status.show {
+      display: block;
+    }
+
+    .image-board {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .image-tile {
+      min-height: 132px;
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      align-items: end;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #26394f, #0d243b);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .image-tile::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px dashed rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+    }
+
+    .image-tile::after {
+      content: "替换为真实现场图";
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      color: rgba(255, 255, 255, 0.45);
+      font-size: 12px;
+    }
+
+    .image-tile strong {
+      position: relative;
+      z-index: 1;
+      color: #fff;
+      font-size: 18px;
+    }
+
+    .section {
+      padding: 82px 0;
+    }
+
+    .section-tight {
+      padding: 64px 0;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+
+    .section-kicker {
+      color: var(--orange);
+      font-weight: 950;
+      letter-spacing: 1.8px;
+      font-size: 13px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(28px, 3vw, 42px);
+      line-height: 1.16;
+      color: var(--navy);
+      letter-spacing: -1px;
+    }
+
+    .section-desc {
+      margin: 10px 0 0;
+      color: var(--steel);
+      max-width: 760px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .grid-5 {
+      grid-template-columns: repeat(5, 1fr);
+    }
+
+    .grid-4 {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .grid-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 10px 24px rgba(11, 31, 53, 0.06);
+    }
+
+    .category-card {
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(255, 159, 28, 0.18), rgba(255, 209, 102, 0.25));
+      color: var(--navy);
+      font-size: 25px;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      margin: 0 0 9px;
+      color: var(--navy);
+      font-size: 20px;
+      letter-spacing: -0.3px;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--steel);
+      font-size: 15px;
+    }
+
+    .tag-list {
+      margin-top: auto;
+      padding-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: #f1f5f9;
+      color: #344054;
+      border: 1px solid #e2e8f0;
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .dark-section {
+      background:
+        radial-gradient(circle at 85% 15%, rgba(255, 159, 28, 0.18), transparent 24%),
+        linear-gradient(135deg, #0b1f35, #0f2c49);
+      color: #fff;
+    }
+
+    .dark-section .section-title {
+      color: #fff;
+    }
+
+    .dark-section .section-desc {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .benefit-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      box-shadow: none;
+    }
+
+    .benefit-card h3 {
+      color: #fff;
+    }
+
+    .benefit-card p {
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .price-wrap {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .price-box {
+      background: #fff;
+      border-radius: 24px;
+      padding: 30px;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+
+    .price-box.highlight {
+      background: linear-gradient(135deg, var(--navy), #14395d);
+      color: #fff;
+      border: 0;
+    }
+
+    .price-box.highlight h3 {
+      color: #fff;
+    }
+
+    .price-box.highlight p {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .factor-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .factor {
+      padding: 10px 12px;
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      border-radius: 999px;
+      color: #334155;
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .highlight .factor {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .big-call {
+      margin: 18px 0;
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255, 159, 28, 0.15);
+      border: 1px solid rgba(255, 159, 28, 0.26);
+      color: #fff;
+      font-size: 20px;
+      font-weight: 950;
+      line-height: 1.45;
+    }
+
+    .process {
+      counter-reset: step;
+    }
+
+    .step {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      position: absolute;
+      right: 18px;
+      top: 8px;
+      font-size: 54px;
+      line-height: 1;
+      font-weight: 950;
+      color: rgba(11, 31, 53, 0.07);
+    }
+
+    .scene-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 74px;
+      font-weight: 900;
+      color: var(--navy);
+    }
+
+    .scene-dot {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--orange), var(--yellow));
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      color: var(--navy);
+    }
+
+    .case-card {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .case-img {
+      height: 150px;
+      background:
+        linear-gradient(rgba(11, 31, 53, 0.18), rgba(11, 31, 53, 0.55)),
+        linear-gradient(135deg, #65758a, #172b44);
+      display: flex;
+      align-items: end;
+      padding: 18px;
+      color: #fff;
+      font-weight: 950;
+      font-size: 19px;
+    }
+
+    .case-body {
+      padding: 22px;
+    }
+
+    .case-meta {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .case-meta div {
+      padding: 12px;
+      border-radius: 14px;
+      background: #f7f9fc;
+      border: 1px solid #e7edf5;
+      color: #475569;
+      font-size: 14px;
+    }
+
+    .case-meta strong {
+      color: var(--navy);
+    }
+
+    .faq {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .faq-btn {
+      width: 100%;
+      border: 0;
+      background: #fff;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 950;
+      color: var(--navy);
+      text-align: left;
+    }
+
+    .faq-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      transition: transform 0.18s ease;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--steel);
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+      background: rgba(255, 159, 28, 0.18);
+    }
+
+    .contact-section {
+      background: #071829;
+      color: #fff;
+      padding: 76px 0 34px;
+    }
+
+    .contact-box {
+      background:
+        radial-gradient(circle at top right, rgba(255, 159, 28, 0.18), transparent 30%),
+        linear-gradient(135deg, #102d4a, #0b1f35);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 28px;
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      box-shadow: 0 26px 70px rgba(0, 0, 0, 0.24);
+    }
+
+    .contact-box h2 {
+      margin: 0;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.15;
+      letter-spacing: -1px;
+    }
+
+    .contact-box p {
+      color: rgba(255, 255, 255, 0.76);
+      margin: 14px 0 0;
+      font-size: 17px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-item {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .contact-item small {
+      display: block;
+      color: rgba(255, 255, 255, 0.56);
+      margin-bottom: 2px;
+    }
+
+    .contact-item strong {
+      color: #fff;
+      font-size: 17px;
+    }
+
+    .footer {
+      margin-top: 28px;
+      color: rgba(255, 255, 255, 0.52);
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .mobile-actions {
+      display: none;
+    }
+
+    @media (max-width: 1100px) {
+      .grid-5 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 920px) {
+      body {
+        padding-bottom: 74px;
+      }
+
+      .topbar {
+        display: none;
+      }
+
+      .header-inner {
+        min-height: 64px;
+      }
+
+      .nav,
+      .header-actions {
+        display: none;
+      }
+
+      .hero-inner {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 34px 0 28px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+        letter-spacing: -1.2px;
+      }
+
+      .hero-subtitle {
+        font-size: 16px;
+      }
+
+      .hero-cta .btn {
+        flex: 1 1 calc(50% - 8px);
+        padding: 14px 12px;
+        font-size: 15px;
+      }
+
+      .trust-pills {
+        gap: 8px;
+      }
+
+      .pill {
+        font-size: 13px;
+        padding: 7px 10px;
+      }
+
+      .image-board {
+        display: none;
+      }
+
+      .quote-card {
+        padding: 18px;
+        border-radius: 20px;
+      }
+
+      .section {
+        padding: 58px 0;
+      }
+
+      .section-tight {
+        padding: 46px 0;
+      }
+
+      .section-header {
+        display: block;
+      }
+
+      .grid-5,
+      .grid-4,
+      .grid-3,
+      .grid-2,
+      .price-wrap,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      .category-card {
+        min-height: auto;
+      }
+
+      .contact-box {
+        padding: 24px;
+      }
+
+      .mobile-actions {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 80;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(255, 255, 255, 0.94);
+        border-top: 1px solid var(--line);
+        backdrop-filter: blur(14px);
+      }
+
+      .mobile-actions .btn {
+        min-height: 50px;
+        border-radius: 14px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .container {
+        width: min(var(--max), calc(100% - 28px));
+      }
+
+      .logo span {
+        font-size: 15px;
+      }
+
+      .logo small {
+        font-size: 11px;
+      }
+
+      .hero-cta {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero-cta .btn {
+        width: 100%;
+      }
+
+      .btn {
+        padding-left: 14px;
+        padding-right: 14px;
+      }
+
+      .card {
+        padding: 18px;
+      }
+
+      .case-img {
+        height: 128px;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "电力设备回收服务中心",
+      "description": "专业回收变压器、发电机、电缆线、配电柜、开关柜等电力设备，支持上门看货、免费估价、拆除清运、快速结算。",
+      "telephone": "138-0000-0000",
+      "areaServed": "本市及周边，大宗设备可跨区域服务",
+      "openingHours": "Mo-Su 08:00-22:00"
+    }
+  </script>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>专业电力设备回收｜支持工厂、工地、仓库、配电房上门看货</div>
+      <div>服务热线：<strong data-site-phone>138-0000-0000</strong> ｜ 微信：<strong data-site-wechat>PowerRecycle888</strong></div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="电力设备回收首页">
+        <span class="logo-mark">⚡</span>
+        <span>
+          <span data-site-name>电力设备回收服务中心</span>
+          <small>变压器｜发电机｜电缆线｜配电柜</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="主导航">
+        <a href="#scope">回收范围</a>
+        <a href="#advantages">选择我们</a>
+        <a href="#price">价格评估</a>
+        <a href="#process">回收流程</a>
+        <a href="#cases">真实案例</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-outline" data-phone-link href="tel:13800000000">电话咨询</a>
+        <button class="btn btn-primary" type="button" data-copy-wechat>微信报价</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div>
+          <div class="eyebrow">高价回收｜免费估价｜上门看货｜当天结算</div>
+          <h1>
+            高价回收<span>变压器 / 发电机 / 电缆线 / 配电柜</span>等电力设备
+          </h1>
+          <p class="hero-subtitle">
+            工厂闲置设备、工程剩余物资、配电房改造拆除设备，一站式上门回收。
+            支持现场估价、拆除清运、吊装装车、快速结算，大宗设备可安排专人对接。
+          </p>
+
+          <div class="hero-cta">
+            <a href="#price" class="btn btn-primary">立即免费估价</a>
+            <a class="btn btn-light" data-phone-link href="tel:13800000000">电话咨询</a>
+            <button class="btn btn-light" type="button" data-copy-wechat>微信报价</button>
+            <a class="btn btn-light" data-whatsapp-link target="_blank" rel="noopener">WhatsApp 报价</a>
+          </div>
+
+          <div class="trust-pills" aria-label="服务承诺">
+            <span class="pill">免费估价</span>
+            <span class="pill">上门看货</span>
+            <span class="pill">拆除清运</span>
+            <span class="pill">当场结算</span>
+            <span class="pill">大宗设备可回收</span>
+            <span class="pill">工厂/工地/仓库/配电房均可服务</span>
+          </div>
+        </div>
+
+        <div class="hero-panel" aria-label="快速报价">
+          <div class="quote-card">
+            <h2>发照片，先估价</h2>
+            <p>提供设备照片、铭牌照片、数量、位置，即可获得初步参考报价。不满意不回收。</p>
+
+            <form class="quote-form" id="quoteForm">
+              <select class="field" name="device" required>
+                <option value="">选择设备类型</option>
+                <option>变压器</option>
+                <option>发电机组</option>
+                <option>电缆线</option>
+                <option>配电柜 / 开关柜</option>
+                <option>工厂闲置电力设备</option>
+                <option>其他电力物资</option>
+              </select>
+
+              <input class="field" name="contact" type="text" placeholder="您的电话或微信" required />
+              <input class="field" name="location" type="text" placeholder="设备所在位置，例如：上海浦东某工厂" required />
+              <textarea class="field" name="detail" placeholder="简单描述：型号、容量、数量、是否需要拆除吊装"></textarea>
+
+              <button class="btn btn-primary" type="submit">复制报价信息并咨询</button>
+              <div class="form-status" id="formStatus">报价信息已复制，请通过电话或微信发送给我们。</div>
+            </form>
+          </div>
+
+          <div class="image-board">
+            <div class="image-tile"><strong>变压器回收现场</strong></div>
+            <div class="image-tile"><strong>发电机组回收</strong></div>
+            <div class="image-tile"><strong>电缆盘 / 电缆线</strong></div>
+            <div class="image-tile"><strong>配电柜拆除清运</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="scope">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Recovery Scope</div>
+            <h2 class="section-title">主要回收范围</h2>
+            <p class="section-desc">
+              覆盖工厂、工程项目、配电房、仓库等场景中的闲置、二手、报废电力设备。
+              可按设备实际情况综合估价，支持大宗整批回收。
+            </p>
+          </div>
+          <a href="#contact" class="btn btn-dark">发送清单报价</a>
+        </div>
+
+        <div class="grid grid-5">
+          <article class="card category-card">
+            <div class="icon">🔌</div>
+            <h3>变压器回收</h3>
+            <p>回收油浸式变压器、干式变压器、箱式变压器、旧变压器、报废变压器、二手变压器。</p>
+            <div class="tag-list">
+              <span class="tag">油浸式</span>
+              <span class="tag">干式</span>
+              <span class="tag">箱变</span>
+              <span class="tag">旧变压器</span>
+            </div>
+          </article>
+
+          <article class="card category-card">
+            <div class="icon">⚙️</div>
+            <h3>发电机回收</h3>
+            <p>回收柴油发电机组、备用发电机、二手发电机、报废发电机、大型发电机组。</p>
+            <div class="tag-list">
+              <span class="tag">柴油机组</span>
+              <span class="tag">备用电源</span>
+              <span class="tag">大型机组</span>
+              <span class="tag">报废发电机</span>
+            </div>
+          </article>
+
+          <article class="card category-card">
+            <div class="icon">🧵</div>
+            <h3>电缆线回收</h3>
+            <p>回收铜芯电缆、铝芯电缆、高压电缆、低压电缆、工程剩余电缆、废旧电缆线。</p>
+            <div class="tag-list">
+              <span class="tag">铜芯电缆</span>
+              <span class="tag">铝芯电缆</span>
+              <span class="tag">高压电缆</span>
+              <span class="tag">剩余线盘</span>
+            </div>
+          </article>
+
+          <article class="card category-card">
+            <div class="icon">🏭</div>
+            <h3>配电设备回收</h3>
+            <p>回收配电柜、开关柜、控制柜、电容柜、变频柜、电力柜、环网柜等成套设备。</p>
+            <div class="tag-list">
+              <span class="tag">配电柜</span>
+              <span class="tag">开关柜</span>
+              <span class="tag">控制柜</span>
+              <span class="tag">环网柜</span>
+            </div>
+          </article>
+
+          <article class="card category-card">
+            <div class="icon">🧲</div>
+            <h3>工厂设备回收</h3>
+            <p>回收电机、铜排、母线槽、断路器、电力物资、闲置设备、拆除设备。</p>
+            <div class="tag-list">
+              <span class="tag">电机</span>
+              <span class="tag">铜排</span>
+              <span class="tag">母线槽</span>
+              <span class="tag">断路器</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="advantages">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Why Choose Us</div>
+            <h2 class="section-title">为什么有设备要处理的客户，更愿意找我们？</h2>
+            <p class="section-desc">
+              客户最关心的不是口号，而是价格是否合理、是否能上门、现场能不能处理、结算是否及时。
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card benefit-card">
+            <div class="icon">💰</div>
+            <h3>价格透明</h3>
+            <p>根据设备型号、容量、重量、铜铝含量、品牌、成色和市场行情合理估价，报价依据清楚。</p>
+          </article>
+
+          <article class="card benefit-card">
+            <div class="icon">🚚</div>
+            <h3>上门回收</h3>
+            <p>支持工厂、工地、仓库、配电房、项目现场上门看货，大宗设备可安排专人对接。</p>
+          </article>
+
+          <article class="card benefit-card">
+            <div class="icon">🏗️</div>
+            <h3>拆除清运</h3>
+            <p>大型设备可安排拆除、吊装、搬运、装车、清运，减少客户现场处理压力。</p>
+          </article>
+
+          <article class="card benefit-card">
+            <div class="icon">⚡</div>
+            <h3>结算快速</h3>
+            <p>确认价格后可现场结算，流程直接，减少等待时间，提高设备处理效率。</p>
+          </article>
+
+          <article class="card benefit-card">
+            <div class="icon">🛠️</div>
+            <h3>经验丰富</h3>
+            <p>熟悉电力设备结构和回收流程，可处理大宗设备、复杂现场和工程剩余物资。</p>
+          </article>
+
+          <article class="card benefit-card">
+            <div class="icon">🧾</div>
+            <h3>正规可靠</h3>
+            <p>按流程回收处理，现场沟通清楚，避免客户处理麻烦，提升交易安全感。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="price">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Price Evaluation</div>
+            <h2 class="section-title">设备能卖多少钱？先看这些因素</h2>
+            <p class="section-desc">
+              电力设备回收价格不是简单按件报价，会综合设备状况、材质含量、拆除运输难度和实时金属行情评估。
+            </p>
+          </div>
+        </div>
+
+        <div class="price-wrap">
+          <div class="price-box highlight">
+            <h3>有照片就能先估价</h3>
+            <p>
+              发送设备整体照片、铭牌照片、数量和所在位置，即可获得初步参考报价。
+              大宗设备、变压器、发电机组、整批电缆和配电柜，可安排上门看货。
+            </p>
+            <div class="big-call">
+              发照片报价，不满意不回收。确认价格后，支持拆除清运和当天结算。
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-primary" data-phone-link href="tel:13800000000">马上电话估价</a>
+              <button class="btn btn-light" type="button" data-copy-wechat>复制微信报价</button>
+            </div>
+          </div>
+
+          <div class="price-box">
+            <h3>影响回收价格的主要因素</h3>
+            <p>报价时建议尽量提供完整信息，信息越准确，参考价越接近现场成交价。</p>
+            <div class="factor-cloud">
+              <span class="factor">设备型号</span>
+              <span class="factor">设备容量</span>
+              <span class="factor">使用年限</span>
+              <span class="factor">品牌</span>
+              <span class="factor">是否正常运行</span>
+              <span class="factor">铜铝含量</span>
+              <span class="factor">设备重量</span>
+              <span class="factor">废铜行情</span>
+              <span class="factor">废铝行情</span>
+              <span class="factor">废铁行情</span>
+              <span class="factor">拆除难度</span>
+              <span class="factor">吊装运输</span>
+              <span class="factor">所在地区</span>
+              <span class="factor">数量规模</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight" id="process">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Process</div>
+            <h2 class="section-title">4 步完成回收，流程清楚，处理更快</h2>
+          </div>
+        </div>
+
+        <div class="grid grid-4 process">
+          <article class="card step">
+            <div class="icon">📷</div>
+            <h3>第 1 步：发送照片</h3>
+            <p>提供设备照片、铭牌照片、数量、地址、现场情况，方便快速判断设备价值。</p>
+          </article>
+
+          <article class="card step">
+            <div class="icon">📊</div>
+            <h3>第 2 步：初步报价</h3>
+            <p>根据设备类型、型号、重量、材质和市场行情，给出初步参考价格。</p>
+          </article>
+
+          <article class="card step">
+            <div class="icon">👷</div>
+            <h3>第 3 步：上门看货</h3>
+            <p>大宗设备或大型设备可安排人员上门评估，现场确认数量和拆运条件。</p>
+          </article>
+
+          <article class="card step">
+            <div class="icon">✅</div>
+            <h3>第 4 步：清运结算</h3>
+            <p>确认价格后安排拆除、吊装、搬运、装车，并完成结算。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="scenes">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Service Scenes</div>
+            <h2 class="section-title">这些场景，都可以联系回收</h2>
+            <p class="section-desc">不管是单台设备，还是整批电力物资，只要有处理需求，都可以先发照片免费估价。</p>
+          </div>
+        </div>
+
+        <div class="grid grid-4">
+          <div class="card scene-card"><span class="scene-dot">1</span>工厂搬迁</div>
+          <div class="card scene-card"><span class="scene-dot">2</span>配电房改造</div>
+          <div class="card scene-card"><span class="scene-dot">3</span>工程剩余电缆处理</div>
+          <div class="card scene-card"><span class="scene-dot">4</span>企业闲置设备处理</div>
+          <div class="card scene-card"><span class="scene-dot">5</span>发电机组更新换代</div>
+          <div class="card scene-card"><span class="scene-dot">6</span>老旧变压器拆除</div>
+          <div class="card scene-card"><span class="scene-dot">7</span>仓库积压电力物资回收</div>
+          <div class="card scene-card"><span class="scene-dot">8</span>项目完工后剩余设备清理</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight" id="cases">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Cases</div>
+            <h2 class="section-title">真实业务场景案例</h2>
+            <p class="section-desc">以下为常见回收项目类型，便于客户快速判断自己的设备是否适合处理。</p>
+          </div>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="card case-card">
+            <div class="case-img">工厂配电房改造设备回收</div>
+            <div class="case-body">
+              <p>客户配电房升级改造，需要集中处理旧设备。</p>
+              <div class="case-meta">
+                <div><strong>回收内容：</strong>旧变压器、配电柜、开关柜、电缆线。</div>
+                <div><strong>服务内容：</strong>上门评估、拆除、吊装、清运、结算。</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-img">工程剩余电缆回收</div>
+            <div class="case-body">
+              <p>项目完工后剩余多盘电缆，需要快速清理现场。</p>
+              <div class="case-meta">
+                <div><strong>回收内容：</strong>铜芯电缆、高压电缆、剩余线盘。</div>
+                <div><strong>服务内容：</strong>现场称重、快速报价、当天装车。</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-img">备用发电机组回收</div>
+            <div class="case-body">
+              <p>企业备用电源更新，需要处理旧柴油发电机组。</p>
+              <div class="case-meta">
+                <div><strong>回收内容：</strong>柴油发电机组、控制柜、连接电缆。</div>
+                <div><strong>服务内容：</strong>检测设备情况，综合评估，现场回收。</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-img">仓库积压电力物资回收</div>
+            <div class="case-body">
+              <p>仓库长期积压电力物资，占用空间，需要整批处理。</p>
+              <div class="case-meta">
+                <div><strong>回收内容：</strong>电力柜、断路器、铜排、母线槽。</div>
+                <div><strong>服务内容：</strong>分类整理、打包清运、集中结算。</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">FAQ</div>
+            <h2 class="section-title">常见问题</h2>
+            <p class="section-desc">报价前可以先了解这些问题，节省沟通时间，也方便更快成交。</p>
+          </div>
+        </div>
+
+        <div class="faq" id="faqList">
+          <div class="faq-item active">
+            <button class="faq-btn" type="button">旧变压器回收价格怎么算？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">主要看型号、容量、重量、铜铝含量、品牌、成色、是否可继续使用，以及当前废铜、废铝、废铁行情。建议提供铭牌照片和设备整体照片，报价更准确。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button">发电机不能用了还可以回收吗？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">可以。不能正常运行的发电机组也有回收价值，会综合发动机、发电机、电控柜、铜线、重量和配件状况评估。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button">电缆线是按米算还是按重量算？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">多数情况下会结合规格、材质和重量评估。工程剩余整盘电缆、废旧电缆、铜芯电缆、铝芯电缆的报价方式会有所不同。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button">大型设备可以上门拆除吗？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">可以。大型变压器、配电柜、发电机组等设备，可根据现场条件安排拆除、吊装、搬运、装车和清运。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button">只有照片可以先报价吗？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">可以。发送设备照片、铭牌照片、数量、位置和现场情况，可先给出参考报价。大宗设备再安排上门确认。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button">少量设备可以回收吗？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">可以先发照片沟通。少量设备会结合距离、类型和价值判断；大宗设备、整批电缆、整批配电设备更适合上门回收。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button">配电柜、开关柜、电力柜是否都能回收？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">可以。配电柜、开关柜、控制柜、电容柜、变频柜、电力柜、环网柜等均可回收，整批处理更方便估价。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button">回收当天可以结算吗？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">价格确认后可现场结算，具体方式可提前沟通，减少客户等待时间。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button">外地或者工地现场可以上门吗？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">可根据设备数量、价值和距离安排。工厂、工地、仓库、配电房等现场均可先发照片评估。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button">报废设备和二手设备价格有什么区别？<span class="faq-icon">+</span></button>
+            <div class="faq-answer">二手设备如果型号较新、品牌较好、可继续使用，通常会高于单纯报废材料价；报废设备主要按材质、重量和行情评估。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2>有闲置变压器、发电机、电缆线或配电设备需要处理？</h2>
+            <p>
+              现在发送照片，免费估价。支持上门看货、拆除清运、吊装装车、当天结算。
+              工厂、工地、仓库、配电房、电力工程剩余物资都可以联系。
+            </p>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary" data-phone-link href="tel:13800000000">电话咨询</a>
+              <button class="btn btn-light" type="button" data-copy-wechat>微信报价</button>
+              <a class="btn btn-light" data-whatsapp-link target="_blank" rel="noopener">WhatsApp 报价</a>
+              <a class="btn btn-light" href="#home">在线咨询</a>
+            </div>
+          </div>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <small>电话</small>
+              <strong data-site-phone>138-0000-0000</strong>
+            </div>
+            <div class="contact-item">
+              <small>微信</small>
+              <strong data-site-wechat>PowerRecycle888</strong>
+            </div>
+            <div class="contact-item">
+              <small>WhatsApp</small>
+              <strong data-site-whatsapp>+86 138 0000 0000</strong>
+            </div>
+            <div class="contact-item">
+              <small>服务地区</small>
+              <strong data-site-area>本市及周边，大宗设备可跨区域服务</strong>
+            </div>
+            <div class="contact-item">
+              <small>公司地址</small>
+              <strong data-site-address>请填写公司地址 / 回收站点地址</strong>
+            </div>
+            <div class="contact-item">
+              <small>营业时间</small>
+              <strong>08:00 - 22:00，节假日可预约</strong>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div>© <span id="year"></span> <span data-site-name>电力设备回收服务中心</span>. All Rights Reserved.</div>
+          <div>主营：变压器回收｜发电机回收｜电缆线回收｜配电柜回收｜工厂设备回收</div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-actions" aria-label="移动端快速联系">
+    <a class="btn btn-dark" data-phone-link href="tel:13800000000">电话咨询</a>
+    <button class="btn btn-primary" type="button" data-copy-wechat>微信报价</button>
+  </div>
+
+  <script>
+    const SITE_CONFIG = {
+      companyName: "电力设备回收服务中心",
+      phoneText: "138-0000-0000",
+      phoneHref: "13800000000",
+      wechat: "PowerRecycle888",
+      whatsappText: "+86 138 0000 0000",
+      whatsappNumber: "8613800000000",
+      serviceArea: "本市及周边，大宗设备可跨区域服务",
+      address: "请填写公司地址 / 回收站点地址"
+    };
+
+    const quoteText = encodeURIComponent(
+      "您好，我有变压器/发电机/电缆线/配电柜等电力设备需要回收，想咨询免费估价。"
+    );
+
+    function setText(selector, value) {
+      document.querySelectorAll(selector).forEach((node) => {
+        node.textContent = value;
+      });
+    }
+
+    function copyToClipboard(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+
+      return new Promise((resolve, reject) => {
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.left = "-9999px";
+        document.body.appendChild(textarea);
+        textarea.focus();
+        textarea.select();
+
+        try {
+          document.execCommand("copy");
+          resolve();
+        } catch (error) {
+          reject(error);
+        } finally {
+          document.body.removeChild(textarea);
+        }
+      });
+    }
+
+    function showToast(message) {
+      const toast = document.createElement("div");
+      toast.textContent = message;
+      toast.style.position = "fixed";
+      toast.style.left = "50%";
+      toast.style.bottom = "92px";
+      toast.style.transform = "translateX(-50%)";
+      toast.style.zIndex = "999";
+      toast.style.padding = "12px 18px";
+      toast.style.borderRadius = "999px";
+      toast.style.background = "#0b1f35";
+      toast.style.color = "#fff";
+      toast.style.fontWeight = "900";
+      toast.style.boxShadow = "0 16px 40px rgba(0,0,0,.22)";
+      toast.style.maxWidth = "calc(100% - 32px)";
+      toast.style.textAlign = "center";
+      document.body.appendChild(toast);
+
+      window.setTimeout(() => {
+        toast.remove();
+      }, 2200);
+    }
+
+    function initSiteInfo() {
+      setText("[data-site-name]", SITE_CONFIG.companyName);
+      setText("[data-site-phone]", SITE_CONFIG.phoneText);
+      setText("[data-site-wechat]", SITE_CONFIG.wechat);
+      setText("[data-site-whatsapp]", SITE_CONFIG.whatsappText);
+      setText("[data-site-area]", SITE_CONFIG.serviceArea);
+      setText("[data-site-address]", SITE_CONFIG.address);
+
+      document.querySelectorAll("[data-phone-link]").forEach((link) => {
+        link.href = `tel:${SITE_CONFIG.phoneHref}`;
+      });
+
+      document.querySelectorAll("[data-whatsapp-link]").forEach((link) => {
+        link.href = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${quoteText}`;
+      });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+    }
+
+    function initWechatCopy() {
+      document.querySelectorAll("[data-copy-wechat]").forEach((button) => {
+        button.addEventListener("click", async () => {
+          try {
+            await copyToClipboard(SITE_CONFIG.wechat);
+            showToast(`微信号已复制：${SITE_CONFIG.wechat}`);
+          } catch (error) {
+            showToast(`微信号：${SITE_CONFIG.wechat}`);
+          }
+        });
+      });
+    }
+
+    function initFaq() {
+      const faqList = document.getElementById("faqList");
+      faqList.addEventListener("click", (event) => {
+        const button = event.target.closest(".faq-btn");
+        if (!button) return;
+
+        const currentItem = button.closest(".faq-item");
+        const isActive = currentItem.classList.contains("active");
+
+        faqList.querySelectorAll(".faq-item").forEach((item) => {
+          item.classList.remove("active");
+        });
+
+        if (!isActive) {
+          currentItem.classList.add("active");
+        }
+      });
+    }
+
+    function initQuoteForm() {
+      const form = document.getElementById("quoteForm");
+      const status = document.getElementById("formStatus");
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const data = new FormData(form);
+        const device = String(data.get("device") || "").trim();
+        const contact = String(data.get("contact") || "").trim();
+        const location = String(data.get("location") || "").trim();
+        const detail = String(data.get("detail") || "").trim();
+
+        if (!device || !contact || !location) {
+          status.textContent = "请填写设备类型、联系方式和设备位置，方便快速估价。";
+          status.classList.add("show");
+          return;
+        }
+
+        const message = [
+          "您好，我有电力设备需要回收，想咨询免费估价：",
+          `设备类型：${device}`,
+          `联系方式：${contact}`,
+          `设备位置：${location}`,
+          `设备情况：${detail || "暂未填写，稍后发送照片和铭牌信息"}`,
+          "我可以提供设备照片、铭牌照片和现场情况。"
+        ].join("\n");
+
+        try {
+          await copyToClipboard(message);
+          status.textContent = "报价信息已复制，请通过电话或微信发送给我们。";
+          status.classList.add("show");
+          showToast("报价信息已复制，可直接微信发送");
+        } catch (error) {
+          status.textContent = `请复制微信号 ${SITE_CONFIG.wechat}，发送设备照片和铭牌照片进行估价。`;
+          status.classList.add("show");
+        }
+      });
+    }
+
+    initSiteInfo();
+    initWechatCopy();
+    initFaq();
+    initQuoteForm();
+  </script>
+</body>
+</html>
